@@ -1,8 +1,8 @@
 class Chronocopy < Formula
   desc "Back up folders to a NAS share with dated snapshots"
   homepage "https://github.com/chronocopy/app"
-  url "https://github.com/chronocopy/app/releases/download/v1.1.0/chronocopy-1.1.0-macos-arm64.tar.gz"
-  sha256 "60b6e44d49d2a9afe7388b3a79cef4e17ef460437c35c7b788a948ad49db263d"
+  url "https://github.com/chronocopy/app/releases/download/v1.2.0/chronocopy-1.2.0-macos-arm64.tar.gz"
+  sha256 "8f7da4aace0fcfa94f7ee7ee5b02d6b1a6ee0ab1f62ffa55691540a49e502312"
   license "MIT"
 
   depends_on arch: :arm64
